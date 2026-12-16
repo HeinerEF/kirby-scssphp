@@ -31,6 +31,7 @@
     },
     {
       "name":     "HeinerEF",
+      "email":    "plugins@heineref.de",
       "homepage": "https://github.com/heineref",
       "role":     "Maintainer of the Kirby 5.x rewrite"
     }
